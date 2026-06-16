@@ -1,0 +1,21 @@
+# Core Framework
+kivy>=2.2.0
+
+# Audio Recording
+pyaudio>=0.2.14
+
+# HTTP Client
+requests>=2.31.0
+
+# Backend Server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Speech Recognition - optimized for mobile
+faster-whisper>=1.0.0
+
+# PyTorch (CPU only for mobile)
+torch>=2.1.0
+
+# Utilities
+numpy>=1.24.0
